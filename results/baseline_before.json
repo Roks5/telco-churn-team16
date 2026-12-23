@@ -1,0 +1,111 @@
+{
+ "commit": "1ac509d2637bd935a99b257702e8035d6b1a7946",
+ "commit_date": "2026-12-21",
+ "python": "3.14.5",
+ "scikit-learn": "1.10.0",
+ "optuna": "5.1.0",
+ "cv": {
+  "LogisticRegression": {
+   "ap": 0.6724780277601081,
+   "sd": 0.01567610191210986
+  },
+  "DecisionTree": {
+   "ap": 0.6157002661490747,
+   "sd": 0.023347089167315746
+  },
+  "RandomForest": {
+   "ap": 0.6630692232556744,
+   "sd": 0.02235237908276892
+  },
+  "HistGradientBoosting": {
+   "ap": 0.6678245280086693,
+   "sd": 0.021764494150922332
+  }
+ },
+ "test": {
+  "ap": 0.6642463132192019,
+  "roc_auc": 0.8475367485597664,
+  "brier": 0.13476085081767272,
+  "selected": 140,
+  "hits": 109,
+  "precision": 0.7785714285714286,
+  "recall": 0.2914438502673797,
+  "lift": 2.933174178762414
+ },
+ "confusion_matrix": [
+  [
+   1004,
+   31
+  ],
+  [
+   265,
+   109
+  ]
+ ],
+ "segments": [
+  {
+   "contract": "Month-to-month",
+   "clients": 773,
+   "churned": 329,
+   "selected": 140,
+   "TP": 109,
+   "FP": 31,
+   "TN": 413,
+   "FN": 220,
+   "precision": 0.778571428571429,
+   "recall": 0.331306990881459,
+   "recall_low": 0.28264968891299,
+   "recall_high": 0.383858343736774,
+   "FNR": 0.668693009118541,
+   "FPR": 0.06981981981982
+  },
+  {
+   "contract": "One year",
+   "clients": 300,
+   "churned": 36,
+   "selected": 0,
+   "TP": 0,
+   "FP": 0,
+   "TN": 264,
+   "FN": 36,
+   "precision": null,
+   "recall": 0.0,
+   "recall_low": 0.0,
+   "recall_high": 0.096421830448576,
+   "FNR": 1.0,
+   "FPR": 0.0
+  },
+  {
+   "contract": "Two year",
+   "clients": 336,
+   "churned": 9,
+   "selected": 0,
+   "TP": 0,
+   "FP": 0,
+   "TN": 327,
+   "FN": 9,
+   "precision": null,
+   "recall": 0.0,
+   "recall_low": 0.0,
+   "recall_high": 0.299152753550959,
+   "FNR": 1.0,
+   "FPR": 0.0
+  },
+  {
+   "contract": "Все",
+   "clients": 1409,
+   "churned": 374,
+   "selected": 140,
+   "TP": 109,
+   "FP": 31,
+   "TN": 1004,
+   "FN": 265,
+   "precision": 0.778571428571429,
+   "recall": 0.29144385026738,
+   "recall_low": 0.247694123128253,
+   "recall_high": 0.339434451385511,
+   "FNR": 0.70855614973262,
+   "FPR": 0.029951690821256
+  }
+ ]
+}

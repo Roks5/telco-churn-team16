@@ -1,0 +1,12 @@
+step,option,inner_ap,chosen
+extra,none,0.6584557956807747,False
+extra,log,0.6717221391927944,True
+extra,new,0.6617739097665707,False
+extra,both,0.671314683533195,False
+contract,ordinal,0.6717221391927944,True
+contract,onehot,0.6714671583155911,False
+impute,median,0.6717221391927944,True
+impute,zero,0.6717038049519908,False
+impute,flag,0.6717937665293513,False
+scaler,robust,0.6717221391927944,True
+scaler,standard,0.6718620829704892,False

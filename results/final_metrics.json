@@ -1,0 +1,109 @@
+{
+ "mode": "full",
+ "trials_per_family_per_fold": 30,
+ "protocol": {
+  "seed": 42,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "metric": "average_precision",
+  "scheme_margin": 0.001,
+  "model_margin": 0.005,
+  "max_precision_drop": 0.05,
+  "outer_hashes": [
+   "59b7844a2a06b3c6",
+   "5dd1474755b56902",
+   "5c237922f76344c8",
+   "a919fccf1eca1f28",
+   "982cfd86641225be"
+  ],
+  "inner_hashes": [
+   [
+    "7cca0016e980d3aa",
+    "bdf7ac3143999ea4",
+    "ed00de2336429122"
+   ],
+   [
+    "4cddf1f8e48c0e37",
+    "abbc507787c9e786",
+    "17219d8f1dcde3f4"
+   ],
+   [
+    "79b579e032a9d75d",
+    "e248479c9a803256",
+    "149199c3aa098804"
+   ],
+   [
+    "3efec73df65e8e02",
+    "599680c4db63686c",
+    "02d0cf2ca728c3cf"
+   ],
+   [
+    "f9467f38842dcb3e",
+    "d711ed27e889738f",
+    "6659ce11f61164e7"
+   ]
+  ]
+ },
+ "versions": {
+  "python": "3.14.5",
+  "scikit-learn": "1.10.0",
+  "optuna": "5.1.0"
+ },
+ "winner": "LogisticRegression",
+ "leader_by_mean_ap": "LogisticRegression",
+ "scheme": {
+  "extra": "log",
+  "contract": "ordinal",
+  "impute": "median",
+  "scaler": "robust",
+  "binary_in_scaler": false
+ },
+ "params": {
+  "alpha": 2.384746904935071
+ },
+ "cv": {
+  "family": "LogisticRegression",
+  "version": "tuned",
+  "ap": 0.6722851720699022,
+  "sd": 0.015607972686176053,
+  "train_ap": 0.6793784104093414,
+  "gap": 0.007093238339439045,
+  "roc_auc": 0.8503157319265602,
+  "brier": 0.13297146256987166,
+  "precision": 0.7642857142857142,
+  "recall": 0.28628762541806024,
+  "lift": 2.880261586239847,
+  "fit_seconds": 0.12250908000860364,
+  "search_seconds": 59.94677580008283
+ },
+ "test": {
+  "ap": 0.6648605608691124,
+  "roc_auc": 0.8478028365496396,
+  "brier": 0.13458844558249328,
+  "selected": 140,
+  "hits": 107,
+  "precision": 0.7642857142857142,
+  "recall": 0.28609625668449196,
+  "lift": 2.879354469060351,
+  "ap_low": 0.6151613159024548,
+  "ap_high": 0.7145534026069077
+ },
+ "test_before": {
+  "ap": 0.6642463132192019,
+  "roc_auc": 0.8475367485597664,
+  "brier": 0.13476085081767272,
+  "selected": 140,
+  "hits": 109,
+  "precision": 0.7785714285714286,
+  "recall": 0.2914438502673797,
+  "lift": 2.933174178762414
+ },
+ "weights_chosen_on_train": "долгие ×10",
+ "equal_recall_shares": {
+  "Month-to-month": 0.12153449387491941,
+  "One year": 0.09292412617220801,
+  "Two year": 0.04415011037527594
+ },
+ "minutes": 3.0409414533351082,
+ "timing_scope": "resumed execution, excludes nested search"
+}

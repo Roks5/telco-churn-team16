@@ -1,0 +1,21 @@
+опыт,вариант,family,extra,contract,impute,scaler,binary_in_scaler,ap,sd,columns,fit_seconds,found_month,found_long
+договор,ordinal,LogisticRegression,log,ordinal,median,robust,False,0.673297284485489,0.01590477783919562,44,0.027904459973797202,429/1326,0/169
+договор,onehot,LogisticRegression,log,onehot,median,robust,False,0.6730955637982141,0.015532382554652288,46,0.031196059985086323,431/1326,0/169
+договор,ordinal,DecisionTree,log,ordinal,median,robust,False,0.6157384853638235,0.02339675918324915,44,0.027739659976214172,409/1326,0/169
+договор,onehot,DecisionTree,log,onehot,median,robust,False,0.6157384853638235,0.02339675918324915,46,0.02831438002176583,409/1326,0/169
+договор,ordinal,RandomForest,log,ordinal,median,robust,False,0.6602417003802966,0.019520154605909827,44,0.3797609599772841,424/1326,0/169
+договор,onehot,RandomForest,log,onehot,median,robust,False,0.6612631042289875,0.020069484926974697,46,1.66054135998711,421/1326,0/169
+договор,ordinal,HistGradientBoosting,log,ordinal,median,robust,False,0.6680044742865823,0.021266599663718105,44,0.8684605000540614,430/1326,0/169
+договор,onehot,HistGradientBoosting,log,onehot,median,robust,False,0.6679964233169633,0.021278659482115582,46,0.9479848999995738,429/1326,0/169
+масштаб,robust,LogisticRegression,log,ordinal,median,robust,False,0.673297284485489,0.01590477783919562,44,0.30766586000099777,429/1326,0/169
+масштаб,standard,LogisticRegression,log,ordinal,median,standard,False,0.6733110024616081,0.015807016501912827,44,0.3105803600279614,432/1326,0/169
+масштаб,none,LogisticRegression,log,ordinal,median,none,False,0.6732445023512639,0.015726588743202343,44,4.896702880016528,430/1326,0/169
+масштаб,"прежняя ветка, 0/1 вместе с числами",LogisticRegression,both,onehot,median,robust,True,0.6724152960790246,0.015915242990562645,47,0.20971524000633507,428/1326,0/169
+масштаб,"те же поля, 0/1 отдельно",LogisticRegression,both,onehot,median,robust,False,0.6724152960790246,0.015915242990562645,47,0.29739091999363154,428/1326,0/169
+пропуски,median,LogisticRegression,log,ordinal,median,robust,False,0.673297284485489,0.01590477783919562,44,0.14215941999573262,429/1326,0/169
+пропуски,zero,LogisticRegression,log,ordinal,zero,robust,False,0.6732588765307106,0.015879016516811645,44,0.11358026002999395,430/1326,0/169
+пропуски,flag,LogisticRegression,log,ordinal,flag,robust,False,0.6733328767300999,0.015851075953011783,45,0.12757377999369054,430/1326,0/169
+признаки,none,LogisticRegression,none,ordinal,median,robust,False,0.6608888630835409,0.019329721101143792,43,0.1645039799856022,423/1326,0/169
+признаки,log,LogisticRegression,log,ordinal,median,robust,False,0.673297284485489,0.01590477783919562,44,0.1690266799647361,429/1326,0/169
+признаки,new,LogisticRegression,new,ordinal,median,robust,False,0.663493491577308,0.01537031323185555,44,0.27389653997961433,423/1326,0/169
+признаки,both,LogisticRegression,both,ordinal,median,robust,False,0.6723009219995106,0.015891897825769146,45,0.23729294000659137,427/1326,0/169
