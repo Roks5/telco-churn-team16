@@ -1,5 +1,6 @@
 .venv/
 data/
+results_quick/
 *.zip
 __pycache__/
 *.pkl
